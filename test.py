@@ -12,9 +12,9 @@ async def main():
         light_matrix.write(str(i + 1))
         # Zufällige Lenkung: -100 (links) bis 100 (rechts)
         steering = random.randint(-100, 100)
-        # Zufällige Strecke: 180 bis 720 Grad (0.5 bis 2 Umdrehungen)
-        degrees = random.randint(180, 720)
+        # Zufällige Strecke: 1800 bis 3600 Grad (5 bis 10 Umdrehungen)
+        degrees = random.randint(1800, 3600)
 
-        await motor_pair.move_for_degrees(motor_pair.PAIR_1, degrees, steering)
+        await motor_pair.move_for_degrees(motor_pair.PAIR_1, degrees, steering, velocity=1000)
 
 runloop.run(main())
