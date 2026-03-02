@@ -6,7 +6,7 @@ import random
 
 async def main():
     # Motoren koppeln: linkes Rad = D, rechtes Rad = C
-    motor_pair.pair(motor_pair.PAIR_1, port.D, port.C)
+    motor_pair.pair(motor_pair.PAIR_1, port.C, port.D)
 
     # Motor E dauerhaft drehen
     motor.run(port.E, 1000)
